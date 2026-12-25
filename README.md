@@ -20,3 +20,9 @@ The game in folder 6 is meant to go wrong: get some cakes, refresh the page and 
 To wipe a saved game, press F12, click Console and run:
 
     localStorage.clear(); location.reload();
+
+## Watch
+
+- [The full tutorial](https://www.youtube.com/watch?v=vCA723xUDko)
+- [JavaScript in Under a Minute](https://youtube.com/shorts/1meNKaHbATM)
+- [More from Mug & Bug](https://www.youtube.com/@mugandbug)

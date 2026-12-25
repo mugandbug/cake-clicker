@@ -1,0 +1,24 @@
+body {
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  color: #1d1a2f;
+  background: #fff0a6;
+}
+h1 { font-size: 3rem; margin-bottom: 0; }
+p { font-size: 2rem; margin: 1rem; }
+button {
+  display: block;
+  margin: 1rem auto;
+  padding: 1rem 2rem;
+  font: inherit;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: inherit;
+  background: #ffc145;
+  border: 4px solid #1d1a2f;
+  border-radius: 1.5rem;
+  cursor: pointer;
+}
+button:active { transform: scale(0.95); }
+#cake { background: #ffb3c1; }
+#cake::before { content: "🎂"; display: block; font-size: 7rem; }
